@@ -26,4 +26,5 @@ endif
 libgralloc_la_LDFLAGS = \
 	$(top_builddir)/hardware/libhardware.la \
 	$(top_builddir)/ui/libui.la \
+	-lpthread \
 	-version-info "1":"0":"0"
